@@ -1,0 +1,261 @@
+{
+  "packageId": "nedbank-securefiletransfer-intermediate",
+  "slug": "nedbank-securefiletransfer-intermediate",
+  "title": "Secure File Transfer \u2014 File Transfer Operations & Automation \u2014 Intermediate Skills Assessment",
+  "version": 1,
+  "exportedAt": "2026-08-26T09:58:24.000Z",
+  "exportTarget": "zip",
+  "deliverableConfig": {
+    "arm": {
+      "enabled": true,
+      "stages": 1
+    },
+    "cse": {
+      "enabled": true
+    },
+    "labGuide": {
+      "enabled": true,
+      "exercises": 7
+    },
+    "questions": {
+      "enabled": true
+    },
+    "validations": {
+      "enabled": true
+    },
+    "solution": {
+      "enabled": true
+    },
+    "rbac": {
+      "enabled": false
+    },
+    "policy": {
+      "enabled": false
+    },
+    "readme": {
+      "enabled": false
+    },
+    "specSheet": {
+      "enabled": true
+    }
+  },
+  "artifacts": [
+    {
+      "path": "Inline-Questions/question-01.md",
+      "kind": "question_md",
+      "lintStatus": "pending",
+      "facilitatorOnly": false
+    },
+    {
+      "path": "Inline-Questions/question-02.md",
+      "kind": "question_md",
+      "lintStatus": "pending",
+      "facilitatorOnly": false
+    },
+    {
+      "path": "Inline-Questions/question-03.md",
+      "kind": "question_md",
+      "lintStatus": "pending",
+      "facilitatorOnly": false
+    },
+    {
+      "path": "Inline-Questions/question-04.md",
+      "kind": "question_md",
+      "lintStatus": "pending",
+      "facilitatorOnly": false
+    },
+    {
+      "path": "Inline-Questions/question-05.md",
+      "kind": "question_md",
+      "lintStatus": "pending",
+      "facilitatorOnly": false
+    },
+    {
+      "path": "Inline-Questions/question-06.md",
+      "kind": "question_md",
+      "lintStatus": "pending",
+      "facilitatorOnly": false
+    },
+    {
+      "path": "Inline-Questions/question-07.md",
+      "kind": "question_md",
+      "lintStatus": "pending",
+      "facilitatorOnly": false
+    },
+    {
+      "path": "Inline-Questions/question-08.md",
+      "kind": "question_md",
+      "lintStatus": "pending",
+      "facilitatorOnly": false
+    },
+    {
+      "path": "Inline-Questions/question-09.md",
+      "kind": "question_md",
+      "lintStatus": "pending",
+      "facilitatorOnly": false
+    },
+    {
+      "path": "Inline-Questions/question-10.md",
+      "kind": "question_md",
+      "lintStatus": "pending",
+      "facilitatorOnly": false
+    },
+    {
+      "path": "Inline-Questions/question-11.md",
+      "kind": "question_md",
+      "lintStatus": "pending",
+      "facilitatorOnly": false
+    },
+    {
+      "path": "Inline-Questions/question-12.md",
+      "kind": "question_md",
+      "lintStatus": "pending",
+      "facilitatorOnly": false
+    },
+    {
+      "path": "Inline-Questions/question-13.md",
+      "kind": "question_md",
+      "lintStatus": "pending",
+      "facilitatorOnly": false
+    },
+    {
+      "path": "Inline-Questions/question-14.md",
+      "kind": "question_md",
+      "lintStatus": "pending",
+      "facilitatorOnly": false
+    },
+    {
+      "path": "Inline-Questions/question-15.md",
+      "kind": "question_md",
+      "lintStatus": "pending",
+      "facilitatorOnly": false
+    },
+    {
+      "path": "LabGuidePackage/LabGuide/M00-GettingStarted.md",
+      "kind": "getting_started",
+      "lintStatus": "pending",
+      "facilitatorOnly": false
+    },
+    {
+      "path": "LabGuidePackage/LabGuide/Exercise-01.md",
+      "kind": "exercise_md",
+      "lintStatus": "pending",
+      "facilitatorOnly": false
+    },
+    {
+      "path": "LabGuidePackage/LabGuide/Exercise-02.md",
+      "kind": "exercise_md",
+      "lintStatus": "pending",
+      "facilitatorOnly": false
+    },
+    {
+      "path": "LabGuidePackage/LabGuide/Exercise-03.md",
+      "kind": "exercise_md",
+      "lintStatus": "pending",
+      "facilitatorOnly": false
+    },
+    {
+      "path": "LabGuidePackage/LabGuide/Exercise-04.md",
+      "kind": "exercise_md",
+      "lintStatus": "pending",
+      "facilitatorOnly": false
+    },
+    {
+      "path": "LabGuidePackage/LabGuide/Exercise-05.md",
+      "kind": "exercise_md",
+      "lintStatus": "pending",
+      "facilitatorOnly": false
+    },
+    {
+      "path": "LabGuidePackage/LabGuide/Exercise-06.md",
+      "kind": "exercise_md",
+      "lintStatus": "pending",
+      "facilitatorOnly": false
+    },
+    {
+      "path": "LabGuidePackage/LabGuide/Exercise-07.md",
+      "kind": "exercise_md",
+      "lintStatus": "pending",
+      "facilitatorOnly": false
+    },
+    {
+      "path": "LabGuidePackage/LabGuide/media/.gitkeep",
+      "kind": "media",
+      "lintStatus": "passed",
+      "facilitatorOnly": false
+    },
+    {
+      "path": "LabGuidePackage/Solution-guide/solution-guide.md",
+      "kind": "solution_md",
+      "lintStatus": "pending",
+      "facilitatorOnly": true
+    },
+    {
+      "path": "LabGuidePackage/masterdoc.json",
+      "kind": "masterdoc",
+      "lintStatus": "passed",
+      "facilitatorOnly": false
+    },
+    {
+      "path": "Spec.md",
+      "kind": "spec_md",
+      "lintStatus": "passed",
+      "facilitatorOnly": false
+    },
+    {
+      "path": "Validations/Validation.md",
+      "kind": "validation_md",
+      "lintStatus": "passed",
+      "facilitatorOnly": false
+    },
+    {
+      "path": "assessment-brief.md",
+      "kind": "brief_md",
+      "lintStatus": "passed",
+      "facilitatorOnly": true
+    },
+    {
+      "path": "DeploymentPackage/bootstrap-01.sh",
+      "kind": "psscript",
+      "lintStatus": "pending",
+      "facilitatorOnly": false
+    },
+    {
+      "path": "DeploymentPackage/deploy-01.json",
+      "kind": "deployment_arm",
+      "lintStatus": "passed",
+      "facilitatorOnly": false
+    },
+    {
+      "path": "DeploymentPackage/deploy-01.parameters.json",
+      "kind": "deployment_params",
+      "lintStatus": "passed",
+      "facilitatorOnly": false
+    },
+    {
+      "path": "Validations/validate-module1-ibm-sterling-file-gateway-sfg.sh",
+      "kind": "validation_script",
+      "lintStatus": "pending",
+      "facilitatorOnly": false
+    },
+    {
+      "path": "Validations/validate-module2-connect-direct.sh",
+      "kind": "validation_script",
+      "lintStatus": "pending",
+      "facilitatorOnly": false
+    },
+    {
+      "path": "Validations/validate-module3-git-and-ci-cd-azure-devops.sh",
+      "kind": "validation_script",
+      "lintStatus": "pending",
+      "facilitatorOnly": false
+    },
+    {
+      "path": "Validations/validate-module5-powershell.sh",
+      "kind": "validation_script",
+      "lintStatus": "pending",
+      "facilitatorOnly": false
+    }
+  ],
+  "errors": []
+}
